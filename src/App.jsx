@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Login from "./pages/Login";
-import Signup from "./pages/Signup";
+import Signup from "./pages/SignUp";
 import AuthorDashboard from "./Dashboard/AuthorDashboard";
 import ReaderDashboard from "./Dashboard/ReaderDashboard";
 import CreateArticle from "./pages/CreateArticle";
