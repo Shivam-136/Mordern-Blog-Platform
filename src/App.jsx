@@ -24,7 +24,6 @@ export default function App() {
           <Route path="/create" element={<CreateArticle/>} />
         </Routes>
       </div>  
-
       
     </BrowserRouter>
   );
